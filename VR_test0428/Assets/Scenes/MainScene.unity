@@ -582,6 +582,10 @@ PrefabInstance:
       value: 1506
       objectReference: {fileID: 0}
     - target: {fileID: 1561815598280520887, guid: f55a129529f9f9347ac2e67a59229245, type: 3}
+      propertyPath: sound
+      value: 
+      objectReference: {fileID: 8300000, guid: 433f882fb97502c4888e584417e3c397, type: 3}
+    - target: {fileID: 1561815598280520887, guid: f55a129529f9f9347ac2e67a59229245, type: 3}
       propertyPath: speed
       value: -0.008
       objectReference: {fileID: 0}
@@ -591,7 +595,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1814519229062189253, guid: f55a129529f9f9347ac2e67a59229245, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2309802731666949440, guid: f55a129529f9f9347ac2e67a59229245, type: 3}
       propertyPath: m_LocalPosition.x
@@ -651,7 +655,7 @@ PrefabInstance:
       objectReference: {fileID: 611353738}
     - target: {fileID: 3700130649608806002, guid: f55a129529f9f9347ac2e67a59229245, type: 3}
       propertyPath: m_VersionIndex
-      value: 1364
+      value: 1373
       objectReference: {fileID: 0}
     - target: {fileID: 4023490142421176171, guid: f55a129529f9f9347ac2e67a59229245, type: 3}
       propertyPath: m_Mesh
@@ -700,6 +704,14 @@ PrefabInstance:
     - target: {fileID: 9065681756733666031, guid: f55a129529f9f9347ac2e67a59229245, type: 3}
       propertyPath: m_StaticShadowCaster
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9115558083996546925, guid: f55a129529f9f9347ac2e67a59229245, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 9115558083996546925, guid: f55a129529f9f9347ac2e67a59229245, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1176,6 +1188,9 @@ MonoBehaviour:
   MoveNum: 0.01
   StopNum: 0.4
   speed: -0.004
+  audioSource: {fileID: 811805735}
+  Slide: {fileID: 8300000, guid: 433f882fb97502c4888e584417e3c397, type: 3}
+  Pull: {fileID: 8300000, guid: 7162c8c9fa09799429b71ed3cf65c24e, type: 3}
 --- !u!4 &811805733
 Transform:
   m_ObjectHideFlags: 0
@@ -1217,7 +1232,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: ac2cc7a4b59f3cc48851e649e4c089a7, type: 3}
+  m_Resource: {fileID: 8300000, guid: 433f882fb97502c4888e584417e3c397, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
@@ -1536,6 +1551,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: "\u3010Left\u3011 Pull"
       objectReference: {fileID: 0}
+    - target: {fileID: 3458592594703815582, guid: cb4159831021eac459bf33415b971966, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4823018934151903899, guid: cb4159831021eac459bf33415b971966, type: 3}
       propertyPath: _rotationAxis
       value: 0
@@ -1550,7 +1569,7 @@ PrefabInstance:
       objectReference: {fileID: 984774323}
     - target: {fileID: 8542019765296479547, guid: cb4159831021eac459bf33415b971966, type: 3}
       propertyPath: m_VersionIndex
-      value: 6212
+      value: 6221
       objectReference: {fileID: 0}
     - target: {fileID: 8567997755736257009, guid: cb4159831021eac459bf33415b971966, type: 3}
       propertyPath: m_Mesh

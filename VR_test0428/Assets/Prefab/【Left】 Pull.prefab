@@ -2141,7 +2141,7 @@ MonoBehaviour:
   stop: 0
   speed: -0.004
   audioSource: {fileID: 6784327812188412091}
-  sound: {fileID: 8300000, guid: ba330bcc5746ca547b058a8aead3e6c3, type: 3}
+  sound: {fileID: 8300000, guid: 7162c8c9fa09799429b71ed3cf65c24e, type: 3}
   Child: {fileID: 6483318954194734605}
 --- !u!82 &6784327812188412091
 AudioSource:
@@ -2154,7 +2154,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: ba330bcc5746ca547b058a8aead3e6c3, type: 3}
+  m_Resource: {fileID: 8300000, guid: 7162c8c9fa09799429b71ed3cf65c24e, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
@@ -2331,7 +2331,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Meta.XR.BuildingBlocks::Meta.XR.BuildingBlocks.BuildingBlock
   blockId: 7358e191-33b7-43ca-b066-b2f00531ac66
-  instanceId: 3ed31866-b553-4f50-8e25-ddac4f6abbe9
+  instanceId: 1bbbf714-308e-4246-86f6-b45f8443a6d1
   version: 1
   installationRoutineCheckpoint:
     _installationRoutineId: 
@@ -2885,7 +2885,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Meta.XR.BuildingBlocks::Meta.XR.BuildingBlocks.BuildingBlock
   blockId: f8766c17-aaf8-4b55-9431-de8deea83842
-  instanceId: 529a482b-8f39-4119-b76e-0e8cb731d65f
+  instanceId: 390445a7-8cd7-48b6-ba92-1762316c09e9
   version: 1
   installationRoutineCheckpoint:
     _installationRoutineId: f8338144-8280-4ff6-9455-ae2bb9c20fe8
