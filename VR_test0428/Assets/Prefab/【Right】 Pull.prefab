@@ -137,7 +137,7 @@ MonoBehaviour:
   stop: 0
   speed: -0.004
   audioSource: {fileID: 4174402630678856232}
-  sound: {fileID: 8300000, guid: ba330bcc5746ca547b058a8aead3e6c3, type: 3}
+  sound: {fileID: 8300000, guid: 7162c8c9fa09799429b71ed3cf65c24e, type: 3}
   Child: {fileID: 853181956364337935}
 --- !u!82 &4174402630678856232
 AudioSource:
@@ -150,7 +150,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: ba330bcc5746ca547b058a8aead3e6c3, type: 3}
+  m_Resource: {fileID: 8300000, guid: 7162c8c9fa09799429b71ed3cf65c24e, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1

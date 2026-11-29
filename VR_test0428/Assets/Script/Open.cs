@@ -19,8 +19,8 @@ public class Open : MonoBehaviour
     int Opened;
 
 
-    public AudioSource audioSource;
-    public AudioClip sound;　　//効果音
+    //public AudioSource audioSource;
+    //public AudioClip sound;　　//効果音
 
     [SerializeField] GameObject Child;
 
@@ -50,7 +50,6 @@ public class Open : MonoBehaviour
 
         if (Mathf.Abs(totte.x) > Mathf.Abs(OpenNum))
         {
-            audioSource.PlayOneShot(sound);       //効果音
             Destroy(Child);
             open = true;
         }
@@ -67,32 +66,6 @@ public class Open : MonoBehaviour
 
         stop = true;
         col.enabled = true;
-        yield break;
-    }
-
-    IEnumerator DoorOut()　//とびら　横にスライドして消える
-    {
-        if (OpenNum > 0)
-        {
-            while (transform.position.x <= OpenNum)
-            {
-                Debug.Log("デストロイ");
-
-                transform.Translate((-speed * (float)0.05), 0, 0);
-                yield return new WaitForSeconds(0.01f);
-            }
-        }
-        else
-        {
-            while (transform.position.x >= OpenNum)
-            {
-                Debug.Log("デストロイ");
-
-                transform.Translate((speed * (float)0.05), 0, 0);
-                yield return new WaitForSeconds(0.01f);
-            }
-        }
-
         yield break;
     }
 

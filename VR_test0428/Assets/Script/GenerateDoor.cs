@@ -28,7 +28,8 @@ public class GenerateDoor : MonoBehaviour
 
 
     public AudioSource audioSource;
-    public AudioClip sound;　　//効果音
+    public AudioClip Slide;　　//スライド
+    public AudioClip Pull;  //軋み
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -43,9 +44,13 @@ public class GenerateDoor : MonoBehaviour
 
         if (Door.GetComponent<Open>().open)
         {
-            audioSource.PlayOneShot(sound);       //効果音
+            if (doorRnd <= 2)
+                audioSource.PlayOneShot(Slide);       //効果音
+            else
+                audioSource.PlayOneShot(Pull);       //効果音
 
-            if (Opened<=10)
+
+            if (Opened <= 10)
                 doorRnd = Random.Range(1, 3);
             else
                 doorRnd = Random.Range(1, 5);
