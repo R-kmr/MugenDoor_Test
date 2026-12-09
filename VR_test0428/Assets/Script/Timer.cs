@@ -2,12 +2,16 @@ using UnityEngine;
 using TMPro;
 using UnityEngine.SceneManagement;
 using System.Collections;
+using UnityEngine.UI;
 
 public class Timer : MonoBehaviour
 {
-    public float limitTime = 60;
-
+    public float limitTime;
+    public float MaxTime;
+    public Image Fill;
     public TextMeshProUGUI TimerText;
+
+
     public TextMeshProUGUI timeUpText;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -19,10 +23,12 @@ public class Timer : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        limitTime -= Time.deltaTime;
 
         if (0 < limitTime)   //カウントダウン
         {
-            limitTime -= Time.deltaTime;
+            Fill.fillAmount = Mathf.InverseLerp(0,MaxTime,limitTime);
+
             TimerText.text = limitTime.ToString("F0");
         }
 
@@ -35,11 +41,6 @@ public class Timer : MonoBehaviour
         }
 
     }
-
-    //void ChangeScene()
-    //{
-    //    SceneManager.LoadScene("ResultScene");
-    //}
 
     IEnumerator ChangeScene()
     {
