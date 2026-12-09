@@ -2,6 +2,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using System.Collections;
+using UnityEngine.Audio;
 
 
 public class StartScript : MonoBehaviour
@@ -9,12 +10,16 @@ public class StartScript : MonoBehaviour
     [SerializeField] GameObject Rdoor;
     [SerializeField] GameObject Ldoor;
 
+    public bool Ropen = false;
+    public bool Lopen = false;
+    public AudioSource Slide;　　//スライド効果音
 
     [SerializeField] TextMeshProUGUI TimerText;
     public GameObject Text;
 
+    public GameObject CDcanvas;
 
-    public float countdown = 3f;
+    public float countdown;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -25,14 +30,13 @@ public class StartScript : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (Rdoor.GetComponent<Open>().open)
-            Destroy(Rdoor);
-        if (Ldoor.GetComponent<Open>().open)
-            Destroy(Ldoor);
-
-
-        if (Rdoor.GetComponent<Open>().open && Ldoor.GetComponent<Open>().open) //左右の扉が開いたら
+   
+        if (Ropen && Lopen) //左右の扉が開いたら
         {
+            Debug.Log("あいてるよ");
+
+            CDcanvas.gameObject.SetActive(true);
+
             countdown -= Time.deltaTime;　　//カウントダウン開始
             if (countdown <= 1)
             {
@@ -40,6 +44,19 @@ public class StartScript : MonoBehaviour
                 ChangeScene();
             }
             TimerText.text = countdown.ToString("F0");
+        }
+
+        if (Rdoor.GetComponent<Open>().open)
+        {
+            Slide.Play();       //効果音
+            Destroy(Rdoor);
+            Ropen = true;
+        }
+        if (Ldoor.GetComponent<Open>().open)
+        {
+            Slide.Play();       //効果音
+            Destroy(Ldoor);
+            Lopen = true;
         }
 
     }
