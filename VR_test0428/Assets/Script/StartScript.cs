@@ -12,12 +12,13 @@ public class StartScript : MonoBehaviour
 
     public bool Ropen = false;
     public bool Lopen = false;
-    public AudioSource Slide;　　//スライド効果音
+    public AudioSource Slide;  //スライド効果音
+
+    public GameObject startCanvas;
+    public GameObject Canvas2;
 
     [SerializeField] TextMeshProUGUI TimerText;
-    public GameObject Text;
-
-    public GameObject CDcanvas;
+    public GameObject CDcanvas;  //カウントダウンキャンバス
 
     public float countdown;
 
@@ -33,8 +34,6 @@ public class StartScript : MonoBehaviour
    
         if (Ropen && Lopen) //左右の扉が開いたら
         {
-            Debug.Log("あいてるよ");
-
             CDcanvas.gameObject.SetActive(true);
 
             countdown -= Time.deltaTime;　　//カウントダウン開始
@@ -46,13 +45,13 @@ public class StartScript : MonoBehaviour
             TimerText.text = countdown.ToString("F0");
         }
 
-        if (Rdoor.GetComponent<Open>().open)
+        if (Ropen ==false && Rdoor.GetComponent<Open>().open)
         {
             Slide.Play();       //効果音
             Destroy(Rdoor);
             Ropen = true;
         }
-        if (Ldoor.GetComponent<Open>().open)
+        if (Lopen == false && Ldoor.GetComponent<Open>().open)
         {
             Slide.Play();       //効果音
             Destroy(Ldoor);
@@ -64,7 +63,8 @@ public class StartScript : MonoBehaviour
     IEnumerator StartText()
     {
         yield return new WaitForSeconds(3.0f);
-        Text.gameObject.SetActive(false);
+        startCanvas.gameObject.SetActive(false);
+        Canvas2.gameObject.SetActive(true);
     }
 
     void ChangeScene()
