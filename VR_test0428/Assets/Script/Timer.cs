@@ -11,8 +11,7 @@ public class Timer : MonoBehaviour
     public Image Fill;
     public TextMeshProUGUI TimerText;
 
-
-    public TextMeshProUGUI timeUpText;
+    public GameObject canvas;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -34,9 +33,6 @@ public class Timer : MonoBehaviour
 
         else if (limitTime <= 0)  //タイムアップ
         {
-            timeUpText.text = "TIME UP!";
-
-            // Invoke("ChangeScene", 2.f);
             StartCoroutine("ChangeScene");
         }
 
@@ -44,6 +40,8 @@ public class Timer : MonoBehaviour
 
     IEnumerator ChangeScene()
     {
+        canvas.gameObject.SetActive(true);
+
         yield return new WaitForSeconds(2.0f);
 
         SceneManager.LoadScene("ResultScene");
