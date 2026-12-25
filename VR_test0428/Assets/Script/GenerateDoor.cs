@@ -2,6 +2,7 @@ using UnityEngine;
 using TMPro;
 using System.Collections;
 using UnityEngine.SocialPlatforms.Impl;
+using UnityEngine.SceneManagement;
 
 public class GenerateDoor : MonoBehaviour
 {
@@ -24,12 +25,15 @@ public class GenerateDoor : MonoBehaviour
     public float OpenNum;  //Open判定の値
     public float MoveNum;　//扉スライドに移る値
     public float StopNum;  //扉　止まる位置
-    public float speed;
+  //  public float speed;
 
 
     public AudioSource audioSource;
     public AudioClip Slide;　　//スライド
     public AudioClip Pull;  //軋み
+
+    public GameObject pauseCanvas;
+    public bool Pause = false;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -37,8 +41,35 @@ public class GenerateDoor : MonoBehaviour
 
     }
 
-    // Update is called once per frame
     void Update()
+    {
+        if (Input.GetKey(KeyCode.Space))
+        {
+            pauseCanvas.gameObject.SetActive(true);
+            Time.timeScale = 0;
+            Pause = true;
+        }
+
+        if (Pause)
+        {
+            if (Input.GetKey(KeyCode.C))
+            {
+                pauseCanvas.gameObject.SetActive(false);
+                Time.timeScale = 1;
+                Pause = false;
+            }
+
+            if (Input.GetKey(KeyCode.M))
+            {
+                SceneManager.LoadScene("StartScene");
+                Pause = false;
+            }
+        }
+        
+    }
+
+    // Update is called once per frame
+    void FixedUpdate()
     {
         Door = GameObject.FindWithTag("Door");
 
@@ -79,9 +110,8 @@ public class GenerateDoor : MonoBehaviour
             Text.text = opened;
         }
 
-
+       
     }
-
 
     public static int GetScore()
     {

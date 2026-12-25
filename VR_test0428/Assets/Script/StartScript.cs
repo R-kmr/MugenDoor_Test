@@ -25,7 +25,7 @@ public class StartScript : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        StartCoroutine("StartText");
+       // StartCoroutine("StartText");
     }
 
     // Update is called once per frame
@@ -58,14 +58,30 @@ public class StartScript : MonoBehaviour
             Lopen = true;
         }
 
+        if (Input.GetKey(KeyCode.Space))
+        {
+            Ropen = true;
+            Lopen = true;
+        }
+
     }
 
-    IEnumerator StartText()
+    private void OnTriggerEnter(Collider other)
     {
-        yield return new WaitForSeconds(3.0f);
-        startCanvas.gameObject.SetActive(false);
-        Canvas2.gameObject.SetActive(true);
+        if (other.CompareTag("Player"))
+        {
+            startCanvas.gameObject.SetActive(false);
+            Canvas2.gameObject.SetActive(true);
+        }
     }
+
+
+    //IEnumerator StartText()
+    //{
+    //    yield return new WaitForSeconds(3.0f);
+    //    startCanvas.gameObject.SetActive(false);
+    //    Canvas2.gameObject.SetActive(true);
+    //}
 
     void ChangeScene()
     {
