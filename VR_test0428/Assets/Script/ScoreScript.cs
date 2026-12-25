@@ -27,12 +27,12 @@ public class ScoreScript : MonoBehaviour
         string opened = score.ToString();
         Text.text = opened;
 
-        if(Rdoor.GetComponent<Open>().open)
+        if (Rdoor.GetComponent<Open>().open || Input.GetKey(KeyCode.M))
         {
-
+            Invoke("ChangeScene", 2.0f);
         }
 
-        if(Ldoor.GetComponent<Open>().open)
+        if (Ldoor.GetComponent<Open>().open || Input.GetKey(KeyCode.R))
         {
             Invoke("ChangeScene", 2.0f);
         }

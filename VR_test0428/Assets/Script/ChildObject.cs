@@ -1,18 +1,17 @@
 using System.Reflection;
 using UnityEngine;
+using UnityEngine.Audio;
 
 public class ChildObject : MonoBehaviour
 {
     [SerializeField] GameObject Door;
 
-    public AudioSource sound;
+    public AudioSource asioto;Å@Å@//ë´âπ
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        this.gameObject.transform.parent = Door.transform;
-
-        sound.Play();       //å¯â âπ
+        asioto.Play();       //å¯â âπ
     }
 
     // Update is called once per frame
@@ -22,7 +21,7 @@ public class ChildObject : MonoBehaviour
         if (Door.GetComponent<Open>().stop)
         {
             this.gameObject.transform.parent = null;
-            sound.Stop();
+            asioto.Stop();
         }
     }
 }

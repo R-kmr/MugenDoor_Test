@@ -1679,7 +1679,7 @@ MonoBehaviour:
   StopNum: 0.6
   open: 0
   stop: 0
-  speed: -0.004
+  speed: -0.01
   Child: {fileID: 4143701080925004165}
 --- !u!114 &5820259098568641589
 MonoBehaviour:
@@ -1694,7 +1694,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Meta.XR.BuildingBlocks::Meta.XR.BuildingBlocks.BuildingBlock
   blockId: 7358e191-33b7-43ca-b066-b2f00531ac66
-  instanceId: c335bc45-cc74-4761-a73f-b67dd4b3729c
+  instanceId: f719bcde-b2b3-4889-b73c-6f5c8280fcc9
   version: 1
   installationRoutineCheckpoint:
     _installationRoutineId: 
@@ -1886,7 +1886,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Meta.XR.BuildingBlocks::Meta.XR.BuildingBlocks.BuildingBlock
   blockId: f8766c17-aaf8-4b55-9431-de8deea83842
-  instanceId: 8d11f62d-d419-4711-aa3b-589ecab072af
+  instanceId: cd01239f-f315-4ce7-b63e-1fb55d6fa806
   version: 1
   installationRoutineCheckpoint:
     _installationRoutineId: f8338144-8280-4ff6-9455-ae2bb9c20fe8
@@ -2100,7 +2100,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ChildObject
   Door: {fileID: 1814519229062189253}
-  sound: {fileID: 954336654691543566}
+  asioto: {fileID: 954336654691543566}
 --- !u!82 &954336654691543566
 AudioSource:
   m_ObjectHideFlags: 0
@@ -2316,8 +2316,8 @@ Transform:
   m_GameObject: {fileID: 6809324492819740469}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 1, y: 0, z: -2.5}
-  m_LocalScale: {x: 5, y: 0.8, z: 14}
+  m_LocalPosition: {x: 1, y: 0, z: -5}
+  m_LocalScale: {x: 5, y: 0.8, z: 12}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 2309802731666949440}

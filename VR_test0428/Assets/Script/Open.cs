@@ -15,7 +15,7 @@ public class Open : MonoBehaviour
     public bool open = false;
     public bool stop = false; //”à’èˆÊ’u‚©”»’è
 
-    public float speed;
+    float speed = -0.03f;
     int Opened;
 
 
@@ -60,8 +60,8 @@ public class Open : MonoBehaviour
     {
         while (transform.position.z > StopNum)
         {
-            transform.Translate(0, 0, (speed- Opened*0.001f));
-            yield return new WaitForSeconds(0.01f);
+            transform.Translate(0, 0,speed /*(speed- Opened*0.001f)*/);
+            yield return new WaitForSeconds(0.001f);
         }
 
         stop = true;

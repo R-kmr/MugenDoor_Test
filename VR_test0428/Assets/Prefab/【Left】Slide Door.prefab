@@ -1637,7 +1637,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ChildObject
   Door: {fileID: 7751806709780899462}
-  sound: {fileID: 5281661065641884653}
+  asioto: {fileID: 5281661065641884653}
 --- !u!82 &5281661065641884653
 AudioSource:
   m_ObjectHideFlags: 0
@@ -1853,8 +1853,8 @@ Transform:
   m_GameObject: {fileID: 4914916519309411741}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -1, y: 0, z: -2.5}
-  m_LocalScale: {x: 5, y: 0.7999999, z: 14}
+  m_LocalPosition: {x: -1, y: 0, z: -5}
+  m_LocalScale: {x: 5, y: 0.7999999, z: 12}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1447289199689122709}
@@ -2280,7 +2280,7 @@ MonoBehaviour:
   StopNum: 0.6
   open: 0
   stop: 0
-  speed: -0.004
+  speed: -0.01
   Child: {fileID: 364265205139147493}
 --- !u!54 &6309357409309497966
 Rigidbody:
